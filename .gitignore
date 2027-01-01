@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private runtime inputs and local output
+.env
+.env.*
+*.env
+!.env.example
+!.env.dist
+!.env.sample
+!.env.template
+*.log
+*.session
+*.session-journal
+cookies.txt
+cookies.json
+*.p12
+*.pfx
+*.key
+*service-account*.json
+*serviceAccount*.json
+*.pem
